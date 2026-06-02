@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* --- 1. UELOCE Font --- */
+@font-face {
+  font-family: "VeloceFont";
+  src: url("/ITC%20Machine%20Regular/ITC%20Machine%20Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- 2. Naya Bebas Neue Font --- */
+@font-face {
+  font-family: "BebasNeue";
+  /* Yahan se ../public/ hata diya hai aur space ki jagah %20 laga diya hai */
+  src: url("/ITC%20Machine%20Regular/BebasNeue-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* --- 3. Tailwind Configuration --- */
+@theme {
+  --font-veloce: "VeloceFont", sans-serif;
+  --font-bebas: "BebasNeue", sans-serif; /* Naya font Tailwind mein add ho gaya */
+}
+
+/* --- 4. Checkerboard Pattern --- */
+.checkerboard-border {
+  background-image: repeating-conic-gradient(#000 0% 25%, #fff 0% 50%);
+  background-size: 30px 30px; 
+  background-repeat: repeat-x;
+  animation: moveRight 2s linear infinite;
+}
+
+/* --- 5. Animation Logic (Jo miss ho gaya tha) --- */
+@keyframes moveRight {
+  0% {
+    background-position: 0px 0;
+  }
+  100% {
+    /* Yeh value background-size (30px) ke barabar honi chahiye */
+    background-position: 30px 0; 
+  }
+}

@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'VeloceFont';
+    /* Yeh path exact tumhare public folder ke structure ke hisaab se hai */
+    src: url('../public/ITC\ Machine\ Regular/ITC Machine Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Checkerboard Pattern Class */
+.checkerboard-border {
+  background-image: repeating-conic-gradient(#000 0% 25%, #fff 0% 50%);
+  background-size: 30px 30px; /* Aap is value ko kam/zyada karke box ka size adjust kar sakte ho */
+  background-repeat: repeat-x;
+  
+}
